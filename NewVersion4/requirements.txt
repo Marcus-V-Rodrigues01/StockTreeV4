@@ -1,0 +1,16 @@
+# StokTree v4 — bibliotecas
+#
+# O núcleo usa só a biblioteca padrão do Python 3.8+ (nada para instalar):
+#   tkinter (telas), sqlite3 (banco), hashlib (SHA-256 das senhas), unicodedata e re (busca),
+#   difflib e functools (sugestões e cache), pathlib, shutil, os, sys e subprocess (pastas,
+#   backup e reinício ao trocar de usuário), urllib e webbrowser (fotos por link e Google),
+#   csv, datetime, base64 e io.
+#
+# Opcionais (recomendados). Instale com:  pip install -r requirements.txt
+
+# Fotos em JPG/WEBP/BMP, redução para 800 px e colar imagem copiada do navegador.
+# Sem o Pillow o sistema funciona, só com fotos PNG e GIF.
+pillow>=10.0
+
+# Importar planilhas .xlsx (Excel). Sem ele, a importação aceita só .csv.
+openpyxl>=3.1
