@@ -75,6 +75,26 @@ Login inicial (banco novo): **`admin` / `admin`**. Troque a senha criando outro 
 em *Usuários* e excluindo o `admin`.
 
 ---
+ 
+### Caso o programa seja baixado por um arquivo zip, a segurança do Windows pode não deixar executar, causando o seguinte erro: PSSecurityException – Execução de scripts desabilitada no PowerShell
+
+**Tipo de erro:** Erro de segurança do PowerShell (`UnauthorizedAccess`).
+
+**Causa:** O PowerShell está configurado para bloquear a execução de scripts (`.ps1`), impedindo a ativação do ambiente virtual Python (`.venv`).
+
+**Como resolver:** No terminal PowerShell, execute o comando abaixo para permitir temporariamente a execução de scripts na sessão atual:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Em seguida, ative novamente o ambiente virtual:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**Observação:** Essa alteração é temporária e deixa de valer quando a sessão do PowerShell é encerrada.
 
 ## 4. Estrutura de pastas
 
